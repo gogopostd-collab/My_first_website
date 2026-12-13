@@ -1,0 +1,84 @@
+*{
+  box-sizing: border-box;
+  
+}
+body{
+  margin: 0;
+  padding: 20px;
+  font-family: sans-serif;
+  background: #ffe4ef;
+  color: #55455c;
+}
+header{
+  text-align: center;
+  padding: 20px;
+}
+header h1{
+  color: #d95b91;
+}
+.welcome{
+  background: #fff0a8;
+  padding: 25px;
+  border-radius: 25px;
+  margin-bottom: 20px;
+  box-shadow:0 5px 12px #e8b7ca;
+}
+.welcome h2{
+  color: #a85d83;
+}
+.journal{
+  background: #e9dfff;
+  padding: 25x;
+  border-radius: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 18px #d5bce8;
+  line-height: 1.8;
+  border: 2px dashed #c9a9e8;
+}
+.Journal h2{
+  color: #a36bc2;
+  margin-bottom: 20px;
+}
+.Journal h3{
+  text-align: center;
+  color: #e879a8;
+  font-size: 30px;
+}
+.footer{
+  text-align: center;
+  color: #b17b9c;
+  padding: 20px;
+}
+.envelope{
+  background: #ffdbea;
+  padding: 25px;
+  border-radius: 25px;
+  text-align: center;
+  margin-bottom: 25px;
+  border: 2px dashed #e99abd;
+}
+.envelope-icon{
+  font-size: 65px;
+  margin: 20px;
+}
+.envelope-button{
+  background: #d85b91;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 25px;
+  font-size: 16px;
+}
+.hidden{
+  display: none;
+}
+.secret-letter{
+  background: #fff0a8;
+  padding: 20px;
+  border-radius: 20px;
+  margin-top: 25px;
+  line-height: 1.8;
+}
+#secretletter.show{
+  display: block;
+}
